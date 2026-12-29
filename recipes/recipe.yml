@@ -22,7 +22,7 @@ modules:
         - https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
     install:
       packages:
-        - brave-browser
+        - brave-origin
         - neovim
         - ripgrep
         - wl-clipboard
@@ -32,7 +32,6 @@ modules:
     remove:
       packages:
         - firefox
-        - firefox-langpacks
-  
+          
   - type: initramfs
   - type: signing
