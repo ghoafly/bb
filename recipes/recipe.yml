@@ -33,5 +33,6 @@ modules:
       packages:
         - firefox
         - firefox-langpacks
-
+  
+  - type: initramfs
   - type: signing
