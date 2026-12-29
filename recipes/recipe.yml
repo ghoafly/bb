@@ -34,12 +34,5 @@ modules:
         - firefox
         - gnome-software
   
-  - type: default-flatpaks
-    configurations:
-      - notify: false
-        scope: system
-        install:
-          - io.github.kolunmi.Bazaar
-          
   - type: initramfs
   - type: signing
