@@ -23,7 +23,7 @@ modules:
     install:
       packages:
         - brave-origin
-        - neovim
+        - nvi
         - ripgrep
         - wl-clipboard
         - btop
