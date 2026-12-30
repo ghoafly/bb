@@ -24,6 +24,7 @@ modules:
       packages:
         - brave-origin
         - vim
+        - nvim
         - ripgrep
         - wl-clipboard
         - btop
