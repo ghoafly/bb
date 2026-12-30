@@ -23,7 +23,7 @@ modules:
     install:
       packages:
         - brave-origin
-        - nvi
+        - vim
         - ripgrep
         - wl-clipboard
         - btop
@@ -31,7 +31,6 @@ modules:
         - git
     remove:
       packages:
-        - firefox
         - gnome-software
   
   - type: initramfs
