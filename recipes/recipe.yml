@@ -23,6 +23,7 @@ modules:
     install:
       packages:
         - brave-origin
+        - neovim
         - vim
         - ripgrep
         - wl-clipboard
